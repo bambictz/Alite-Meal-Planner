@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alite Meal Planner</title>
+
+<meta name="theme-color" content="#4CAF50">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="css/styles.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/6d7d0d5c96.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🥗 Alite Meal Planner</h1>
+
+<div class="summary">
+
+<div class="summary-card">
+
+<h2>Calories</h2>
+
+<span id="caloriesProgress">0 / 1500</span>
+
+</div>
+
+<div class="summary-card">
+
+<h2>Protein</h2>
+
+<span id="proteinProgress">0 / 100g</span>
+
+</div>
+
+<div class="summary-card">
+
+<h2>Water</h2>
+
+<div id="waterTracker"></div>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+<button class="tab active" data-tab="breakfast">
+
+🍳 Breakfast
+
+</button>
+
+<button class="tab" data-tab="lunch">
+
+🥗 Lunch
+
+</button>
+
+<button class="tab" data-tab="dinner">
+
+🍲 Dinner
+
+</button>
+
+<button class="tab" data-tab="shopping">
+
+🛒 Shopping
+
+</button>
+
+<button class="tab" data-tab="planner">
+
+📅 Planner
+
+</button>
+
+</nav>
+
+<section class="toolbar">
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search recipes...">
+
+<div class="filters">
+
+<button data-filter="all">All</button>
+
+<button data-filter="high-protein">High Protein</button>
+
+<button data-filter="vegetarian">Vegetarian</button>
+
+<button data-filter="beef">Beef</button>
+
+<button data-filter="pork">Pork</button>
+
+</div>
+
+</section>
+
+<main id="content">
+
+</main>
+
+<button id="darkMode">
+
+🌙
+
+</button>
+
+<script src="js/recipes.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/shopping.js"></script>
+<script src="js/planner.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
